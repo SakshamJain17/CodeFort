@@ -1,0 +1,14 @@
+{
+  "name": "@copeybara/harness",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "tsx start.ts" },
+  "dependencies": {
+    "@copeybara/core": "workspace:*",
+    "@copeybara/ens": "workspace:*",
+    "@copeybara/guard": "workspace:*",
+    "@copeybara/quorum": "workspace:*",
+    "viem": "2.21.55"
+  }
+}

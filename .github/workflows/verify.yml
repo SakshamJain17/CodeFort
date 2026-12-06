@@ -1,0 +1,24 @@
+name: Verify Copeybara workspace
+on:
+  push:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm test
+      - run: SOURCE_DATE_EPOCH=0 pnpm --filter @copeybara/kit build
+      - run: node apps/extension/scripts/build.mjs
+      - run: pnpm --filter @copeybara/site build

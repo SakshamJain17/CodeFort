@@ -1,0 +1,22 @@
+{
+  "name": "@copeybara/vite-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes .well-known/copeybara-site.json and a CI summary after each vite build; fails on unpinned third-party scripts. Never publishes.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "dependencies": {
+    "@copeybara/fingerprint": "workspace:*"
+  },
+  "devDependencies": {
+    "vite": "5.4.11",
+    "@copeybara/core": "workspace:*"
+  }
+}

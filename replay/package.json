@@ -1,0 +1,16 @@
+{
+  "name": "@copeybara/replay",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "replay": "tsx ts/cli.ts" },
+  "dependencies": {
+    "@copeybara/adapters": "workspace:*",
+    "@copeybara/core": "workspace:*",
+    "@copeybara/exec": "workspace:*",
+    "@copeybara/guard": "workspace:*",
+    "@copeybara/quorum": "workspace:*",
+    "viem": "2.21.55"
+  },
+  "devDependencies": { "@copeybara/testkit": "workspace:*" }
+}

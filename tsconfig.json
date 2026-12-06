@@ -1,0 +1,59 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "packages/core"
+    },
+    {
+      "path": "packages/sitecheck"
+    },
+    {
+      "path": "packages/testkit"
+    },
+    {
+      "path": "packages/guard"
+    },
+    {
+      "path": "packages/quorum"
+    },
+    {
+      "path": "packages/ens"
+    },
+    {
+      "path": "packages/adapters"
+    },
+    {
+      "path": "packages/exec"
+    },
+    {
+      "path": "apps/kit"
+    },
+    {
+      "path": "apps/site"
+    },
+    {
+      "path": "apps/extension"
+    },
+    {
+      "path": "apps/watcher"
+    },
+    {
+      "path": "packages/fingerprint"
+    },
+    {
+      "path": "packages/protocol-cli"
+    },
+    {
+      "path": "packages/vite-plugin"
+    },
+    {
+      "path": "packages/webpack-plugin"
+    },
+    {
+      "path": "packages/next-plugin"
+    },
+    {
+      "path": "packages/widget"
+    }
+  ]
+}

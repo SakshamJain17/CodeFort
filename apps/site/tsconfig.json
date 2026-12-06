@@ -1,0 +1,37 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "../..",
+    "outDir": "../../node_modules/.tsbuild/site",
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
+    "types": [
+      "vite/client",
+      "qrcode"
+    ]
+  },
+  "references": [
+    {
+      "path": "../../packages/core"
+    },
+    {
+      "path": "../../packages/quorum"
+    },
+    {
+      "path": "../../packages/ens"
+    },
+    {
+      "path": "../../packages/protocol-cli"
+    }
+  ],
+  "include": [
+    "src",
+    "src/*.json",
+    "test",
+    "vite.config.ts",
+    "../../contracts/deployments/*.json",
+    "../../config/*.json",
+    "../../demo-runs/*.json",
+    "site.json"
+  ]
+}

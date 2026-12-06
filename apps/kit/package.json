@@ -1,0 +1,30 @@
+{
+  "name": "@copeybara/kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build && node scripts/inject-csp.mjs dist && node scripts/hash.mjs dist",
+    "check-repro": "node scripts/check-repro.mjs",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@copeybara/adapters": "workspace:*",
+    "@copeybara/core": "workspace:*",
+    "@copeybara/ens": "workspace:*",
+    "@copeybara/exec": "workspace:*",
+    "@copeybara/guard": "workspace:*",
+    "@copeybara/quorum": "workspace:*",
+    "preact": "10.25.4",
+    "viem": "2.21.55",
+    "@copeybara/sitecheck": "workspace:*"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "2.9.4",
+    "vite": "5.4.11",
+    "vite-plugin-singlefile": "2.0.3",
+    "jsdom": "25.0.1",
+    "@playwright/test": "1.49.1",
+    "@copeybara/testkit": "workspace:*"
+  }
+}

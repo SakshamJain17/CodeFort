@@ -1,0 +1,25 @@
+{
+  "name": "copeybara",
+  "description": "Copeybara: the emergency exit for DeFi. A verified one-file exit kit, browser extension, watcher agent and protocol SDK on ENSv2.",
+  "repository": "github:SakshamJain17/CodeFort",
+  "private": true,
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -b",
+    "build": "pnpm -r build",
+    "test:fork": "vitest run -c vitest.fork.config.ts",
+    "copeybara": "node packages/protocol-cli/bin/copeybara.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3",
+    "vitest": "2.1.9"
+  }
+}
