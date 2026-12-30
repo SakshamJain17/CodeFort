@@ -100,7 +100,7 @@ export const INCIDENTS: Incident[] = [
   },
 ];
 
-export const OLD_NAME_NOTE = `Copeybara was first called Blackout, so the demo ENS name (${ENS_NAME}) and this site’s address still use the old name.`;
+export const OLD_NAME_NOTE = `Copeybara was first called Blackout, so the existing demo ENS name (${ENS_NAME}) still uses the old name. This CodeSolstice site is hosted at copeybara-app.vercel.app.`;
 
 export const REPLAY_R1 = {
   title: 'The approval that drained a wallet',

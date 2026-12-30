@@ -48,7 +48,7 @@
 
 > **Demo:** a CodeSolstice demo video has not been published yet. You can [try a real exit on Sepolia](https://copeybara-app.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth) in under a minute.
 
-The video follows one user through a real attack on Sepolia: DemoSwap's site is hijacked and drains a wallet that has no protection; then the website and its RPC are switched off, and the same user exits every position with a saved kit that checks itself against ENS.
+The original demonstration scenario follows one user through a controlled attack on Sepolia: DemoSwap's site is hijacked and drains a wallet that has no protection; then the website and its RPC are switched off, and the same user exits every position with a saved kit that checks itself against ENS.
 
 ## The problem: the contracts were fine, the website was the weapon
 
@@ -386,7 +386,7 @@ cd apps/extension && pnpm e2e                # extension e2e with the real unpac
 - 6 Nov 03:24 IST: the technical PRD ([docs/spec](docs/spec/BLACKOUT-technical-PRD.txt)), drafted by Claude from the team's idea.
 - 6 Nov 03:25 IST: first Claude Code prompt in this repo; 03:28: first commit. Every later change is in `git log`.
 
-The project was first called BLACKOUT and renamed to Copeybara during the event; the old name survives in the ENS name `demoswap-blackout.eth`, the Vercel URL and the frozen `org.blackout.*` records.
+The project was first called BLACKOUT and renamed to Copeybara during the event; the old name survives in the ENS name `demoswap-blackout.eth` and the frozen `org.blackout.*` records.
 
 **Upstream implementation (predates this CodeSolstice adaptation):** all code in `apps/`, `packages/`, `contracts/`, `replay/`, `harness/`, `scripts/` and `tools/`, plus the docs, benchmarks and configs. The capybara mark and brand assets were made by the team during the event.
 
