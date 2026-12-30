@@ -125,7 +125,7 @@ export function Footer() {
       <div class="wrap foot">
         <div class="foot-brand">
           <a class="brand" href="#top"><BrandMark />Copeybara</a>
-          <p>The emergency exit for DeFi. MIT-licensed; source release coming soon. Built at ETHGlobal Mumbai.</p>
+          <p>The emergency exit for DeFi. MIT-licensed. CodeSolstice hackathon adaptation of Copeybara.</p>
           <p class="foot-muted">{OLD_NAME_NOTE}</p>
         </div>
         <nav class="foot-cols" aria-label="Footer">

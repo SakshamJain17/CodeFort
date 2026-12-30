@@ -11,7 +11,7 @@ From an ENS name owned by your Safe to a certified exit in about an hour. Nothin
 ## 1. Get the CLI
 
 ```bash
-git clone https://github.com/Harman206/HACKETH-MUMBAI copeybara && cd copeybara
+git clone https://github.com/SakshamJain17/CodeSolstice copeybara && cd copeybara
 corepack enable && pnpm install
 pnpm copeybara init          # writes copeybara.config.ts
 ```

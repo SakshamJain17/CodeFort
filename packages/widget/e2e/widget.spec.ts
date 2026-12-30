@@ -36,7 +36,7 @@ test('renders under a strict CSP with 0 third-party requests, 0 wallet calls and
   const card = page.locator('copeybara-exit');
   await expect(card.getByText('Verify this file against demoswap-blackout.eth before you use it. This website cannot vouch for itself.')).toBeVisible();
   await expect(card.getByRole('link', { name: 'Download the exit kit' })).toHaveAttribute('href', `${origin}/copeybara-kit.html`);
-  await expect(card.getByRole('link', { name: /Copeybara certified/ })).toHaveAttribute('href', 'https://blackout-red.vercel.app/#/certified/demoswap-blackout.eth');
+  await expect(card.getByRole('link', { name: /Copeybara certified/ })).toHaveAttribute('href', 'https://copeybara-app.vercel.app/#/certified/demoswap-blackout.eth');
   await page.waitForTimeout(500);
 
   expect(requests.filter((u) => !u.startsWith(origin))).toEqual([]);

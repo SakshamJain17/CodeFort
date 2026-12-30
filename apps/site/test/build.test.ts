@@ -15,7 +15,10 @@ beforeAll(() => {
 
 test('no third-party scripts, styles, fonts or analytics', () => {
   expect(html).not.toMatch(/<script[^>]+src=["']https?:/);
-  expect(html).not.toMatch(/<link[^>]+href=["']https?:/);
+  // Canonical metadata identifies the page; it does not load a third-party resource.
+  const resourceHtml = html.replace(/<link\b(?=[^>]*\brel=["']canonical["'])[^>]*>/g, '');
+  expect(resourceHtml).not.toMatch(/<link[^>]+href=["']https?:/);
+  expect(html).toContain('<link rel="canonical" href="https://copeybara-app.vercel.app/">');
   expect(html + js).not.toMatch(/fonts\.googleapis|google-analytics|googletagmanager|segment\.io|plausible/);
 });
 

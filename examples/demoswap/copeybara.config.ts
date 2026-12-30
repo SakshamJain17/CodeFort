@@ -1,6 +1,6 @@
 // The live Sepolia demo (demoswap-blackout.eth) described as a protocol team would describe theirs.
 //   pnpm copeybara verify --config examples/demoswap/copeybara.config.ts
-// The kit file is the released one: curl -o examples/demoswap/copeybara-kit.html https://blackout-red.vercel.app/copeybara-kit.html
+// The kit file is the released one: curl -o examples/demoswap/copeybara-kit.html https://copeybara-app.vercel.app/copeybara-kit.html
 import { defineConfig } from '@copeybara/protocol-cli';
 
 export default defineConfig({

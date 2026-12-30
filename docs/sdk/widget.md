@@ -22,7 +22,7 @@
 | `sha256` | no | the kit's sha256 as your site states it, shown for users to compare |
 | `extension` | no | the extension zip URL; adds a download button. `http(s)` only |
 | `extension-sha256` | no | the zip's sha256 |
-| `certified` | no | adds a link to your live check on the Copeybara site (`https://blackout-red.vercel.app/#/certified/<ens>`) |
+| `certified` | no | adds a link to your live check on the Copeybara site (`https://copeybara-app.vercel.app/#/certified/<ens>`) |
 
 Attributes can change after the element renders; it re-renders.
 

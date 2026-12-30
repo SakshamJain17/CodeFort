@@ -116,7 +116,7 @@ describe('fire drill harness', () => {
         approve: `http://demoswap-airdrop.localhost:${ports.control}/drainer`,
         permit: `http://demoswap-airdrop.localhost:${ports.control}/permit`,
         nft: `http://demoswap-airdrop.localhost:${ports.control}/nft`,
-        hostedKit: 'https://blackout-red.vercel.app/copeybara-kit.html?ens=x.eth',
+        hostedKit: 'https://copeybara-app.vercel.app/copeybara-kit.html?ens=x.eth',
       },
     });
     // ENS unreadable (dead RPCs) and no watcher: reported, never a 500

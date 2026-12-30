@@ -21,7 +21,7 @@ declare const chrome: ChromeLike & {
 };
 
 const RPCS = (networks.defaultRpcs as Record<string, string[]>)['11155111']!;
-export const DEFAULT_KIT_URL = 'https://blackout-red.vercel.app/copeybara-kit.html';
+export const DEFAULT_KIT_URL = 'https://copeybara-app.vercel.app/copeybara-kit.html';
 
 const UR = networks.ens.universalResolver as Address;
 const quorum = (rpcs: string[]) => createQuorum({ urls: rpcs, expectedChainId: 11155111, timeoutMs: 8000 });

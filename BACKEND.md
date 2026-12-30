@@ -1,6 +1,6 @@
 # Copeybara backend and runtime workspace
 
-This repository contains the complete existing Copeybara implementation for the CodeFort project. It preserves the original MIT license and attribution. Source snapshot: Harman206/HACKETH-MUMBAI at `95669a3a13875666c2c97c047285b0251475dea0`; this import does not represent newly written hackathon code.
+This repository contains the complete existing Copeybara implementation for the CodeSolstice project. It preserves the original MIT license and attribution. Source snapshot: Harman206/HACKETH-MUMBAI at `95669a3a13875666c2c97c047285b0251475dea0`; this import does not represent newly written hackathon code.
 
 Copeybara has no central application backend on the user's exit path. Its server-side components are a Node watcher, protocol integration tooling, Solidity setup/permission contracts, and a local demonstration harness. The kit and extension use shared TypeScript packages directly. The full workspace is included so those internal dependencies are present.
 
@@ -9,8 +9,8 @@ Copeybara has no central application backend on the user's exit path. Its server
 Use Node.js 22 and pnpm 9.15.9. Foundry is additionally required for contract tests and mainnet/Sepolia fork tests.
 
 ```sh
-git clone --recurse-submodules https://github.com/SakshamJain17/CodeFort.git
-cd CodeFort
+git clone --recurse-submodules https://github.com/SakshamJain17/CodeSolstice.git
+cd CodeSolstice
 corepack enable
 corepack prepare pnpm@9.15.9 --activate
 pnpm install --frozen-lockfile

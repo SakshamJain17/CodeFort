@@ -1,4 +1,4 @@
-> **CodeFort workspace:** complete source snapshot with the watcher, contracts, shared packages and demo services. Start with [backend setup](BACKEND.md). Original project and MIT attribution are preserved; this import is not a claim of new hackathon work.
+> **CodeSolstice hackathon workspace:** complete source snapshot with the watcher, contracts, shared packages and demo services. Start with [backend setup](BACKEND.md). Original project and MIT attribution are preserved; this import is not a claim of new hackathon work.
 
 <p align="center">
   <img src="assets/brand/icon.png" width="104" alt="Copeybara logo: a lime capybara on a dark tile">
@@ -13,15 +13,15 @@
 </p>
 
 <p align="center">
-  <a href="https://blackout-red.vercel.app"><b>Live site</b></a> ·
-  <a href="https://blackout-red.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth"><b>Try an exit</b></a> ·
+  <a href="https://copeybara-app.vercel.app"><b>Live site</b></a> ·
+  <a href="https://copeybara-app.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth"><b>Try an exit</b></a> ·
   <a href="#demo-video"><b>Demo video</b></a> ·
-  <a href="https://blackout-red.vercel.app/#/docs"><b>Developer docs</b></a> ·
+  <a href="https://copeybara-app.vercel.app/#/docs"><b>Developer docs</b></a> ·
   <a href="#partner-tracks"><b>Partner tracks</b></a>
 </p>
 
 <p align="center">
-  <img alt="ETHGlobal Mumbai 2026" src="https://img.shields.io/badge/ETHGlobal-Mumbai%202026-c4fa4f?labelColor=141615">
+  <img alt="CodeSolstice hackathon" src="https://img.shields.io/badge/Hackathon-CodeSolstice-c4fa4f?labelColor=141615">
   <img alt="ENSv2 on Sepolia" src="https://img.shields.io/badge/ENSv2-live%20on%20Sepolia-c4fa4f?labelColor=141615">
   <img alt="917 tests passing" src="https://img.shields.io/badge/tests-917%20passing-c4fa4f?labelColor=141615">
   <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-c4fa4f?labelColor=141615">
@@ -46,7 +46,7 @@
   [![Watch the Copeybara demo](assets/brand/copey-card-fan.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 -->
 
-> **Watch the demo:** the video is on our ETHGlobal Mumbai showcase page. Or [try a real exit on Sepolia](https://blackout-red.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth) in under a minute.
+> **Demo:** a CodeSolstice demo video has not been published yet. You can [try a real exit on Sepolia](https://copeybara-app.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth) in under a minute.
 
 The video follows one user through a real attack on Sepolia: DemoSwap's site is hijacked and drains a wallet that has no protection; then the website and its RPC are switched off, and the same user exits every position with a saved kit that checks itself against ENS.
 
@@ -161,7 +161,7 @@ Lead property: **censorship resistance**, shown end to end in the demo video and
 
 ## Try it in two minutes
 
-**No install:** open the [live exit kit](https://blackout-red.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth) with any Sepolia wallet, or the [website](https://blackout-red.vercel.app), whose live-demo section reads the ENS release from Sepolia as you watch.
+**No install:** open the [live exit kit](https://copeybara-app.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth) with any Sepolia wallet, or the [website](https://copeybara-app.vercel.app), whose live-demo section reads the ENS release from Sepolia as you watch.
 
 **From source** (Node 22, pnpm 9):
 
@@ -200,7 +200,7 @@ To see the demo tokens in MetaMask, import DUSD `0x79c2D3B20e12c95243C2FeBaE9039
 
 ## Protocol SDK
 
-Any DeFi team can give its users this exit in under an hour. Full guide: [docs/protocol-integration.md](docs/protocol-integration.md) and the [developer docs](https://blackout-red.vercel.app/#/docs), with copy-paste prompts for Claude Code and other coding agents. Nothing in the SDK holds a Safe owner key: every record write is a Safe proposal ([`no-keys.test.ts`](packages/protocol-cli/test/no-keys.test.ts)).
+Any DeFi team can give its users this exit in under an hour. Full guide: [docs/protocol-integration.md](docs/protocol-integration.md) and the [developer docs](https://copeybara-app.vercel.app/#/docs), with copy-paste prompts for Claude Code and other coding agents. Nothing in the SDK holds a Safe owner key: every record write is a Safe proposal ([`no-keys.test.ts`](packages/protocol-cli/test/no-keys.test.ts)).
 
 ```bash
 pnpm copeybara init                        # copeybara.config.ts
@@ -378,15 +378,17 @@ cd apps/kit && pnpm exec playwright test     # e2e: full exit, check-a-transacti
 cd apps/extension && pnpm e2e                # extension e2e with the real unpacked extension
 ```
 
-## Built at ETHGlobal Mumbai: what's new and what's reused
+## Source history and CodeSolstice scope
 
-**When.** Everything in this repository was built during ETHGlobal Mumbai (5–7 November 2026), after kickoff, on the Classic (start fresh) track:
+**CodeSolstice scope.** This workspace imports the existing Copeybara implementation from [Harman206/HACKETH-MUMBAI](https://github.com/Harman206/HACKETH-MUMBAI) at `95669a3a13875666c2c97c047285b0251475dea0`. Repository links, hosting configuration and documentation have been adapted for CodeSolstice. The imported implementation is prior work, not newly written CodeSolstice code. The original MIT license and contributor attribution remain in place.
+
+**Original project history.** The upstream project records its implementation at ETHGlobal Mumbai (5–7 November 2026):
 - 6 Nov 03:24 IST: the technical PRD ([docs/spec](docs/spec/BLACKOUT-technical-PRD.txt)), drafted by Claude from the team's idea.
 - 6 Nov 03:25 IST: first Claude Code prompt in this repo; 03:28: first commit. Every later change is in `git log`.
 
 The project was first called BLACKOUT and renamed to Copeybara during the event; the old name survives in the ENS name `demoswap-blackout.eth`, the Vercel URL and the frozen `org.blackout.*` records.
 
-**New (written at the hackathon):** all code in `apps/`, `packages/`, `contracts/`, `replay/`, `harness/`, `scripts/` and `tools/`, plus the docs, benchmarks and configs. The capybara mark and brand assets were made by the team during the event.
+**Upstream implementation (predates this CodeSolstice adaptation):** all code in `apps/`, `packages/`, `contracts/`, `replay/`, `harness/`, `scripts/` and `tools/`, plus the docs, benchmarks and configs. The capybara mark and brand assets were made by the team during the event.
 
 **Reused, not ours:**
 - **Open-source libraries:** viem, Preact, Vite with `vite-plugin-singlefile`, `marked`, `qrcode`, the Geist fonts, `@anthropic-ai/sdk`; for testing, Vitest, fast-check, Playwright and jsdom; Foundry with `forge-std`.
@@ -401,7 +403,7 @@ The project was first called BLACKOUT and renamed to Copeybara during the event;
 
 <!-- TEAM: add the five names and roles as they appear on the ETHGlobal submission, e.g. "**Name** — role · [@handle](https://x.com/handle)" -->
 
-Built by a team of five at ETHGlobal Mumbai 2026.
+Original Copeybara implementation: the upstream ETHGlobal Mumbai 2026 team. This repository is the CodeSolstice adaptation.
 
 ## License
 

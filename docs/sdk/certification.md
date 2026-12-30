@@ -29,7 +29,7 @@ pnpm copeybara certify      # → .copeybara/certification.json; exit 1 on any �
 1. Fix every ✗ line and run again until it prints `certify: PASS`.
 2. Send us `certification.json`. It holds your name, the block, the kit sha256 and every check.
 3. We review it and add your entry to `config/certified.json` in the public repository: protocol name, ENS name, Safe, resolver, website key, watcher and date.
-4. Your page at `https://blackout-red.vercel.app/#/certified/<your name>` shows the tick from then on, while the live checks pass.
+4. Your page at `https://copeybara-app.vercel.app/#/certified/<your name>` shows the tick from then on, while the live checks pass.
 
 ## Showing it on your site
 

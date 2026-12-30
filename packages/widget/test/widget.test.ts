@@ -56,7 +56,7 @@ describe('<copeybara-exit> rendering', () => {
   test('the certified link goes to the independent live check, and says a badge alone proves nothing', () => {
     const r = mount({ ens: 'demo.eth', certified: '' });
     const a = Array.from(r.querySelectorAll('a')).find((x) => /certified/i.test(x.textContent!))!;
-    expect(a.getAttribute('href')).toBe('https://blackout-red.vercel.app/#/certified/demo.eth');
+    expect(a.getAttribute('href')).toBe('https://copeybara-app.vercel.app/#/certified/demo.eth');
     expect(r.textContent).toMatch(/A badge on this page proves nothing/);
   });
 

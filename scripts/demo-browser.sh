@@ -32,6 +32,6 @@ mkdir -p "$PROFILE"
   --user-data-dir="$PROFILE" \
   --load-extension="$EXT" \
   --no-first-run --no-default-browser-check \
-  "https://blackout-red.vercel.app/" "http://demoswap.localhost:8080/" >/dev/null 2>&1 &
+  "https://copeybara-app.vercel.app/" "http://demoswap.localhost:8080/" >/dev/null 2>&1 &
 echo "Demo browser started with Copeybara loaded (profile: $PROFILE)."
 echo "First time only: install MetaMask from the Chrome Web Store in this window, then run the Copeybara setup."

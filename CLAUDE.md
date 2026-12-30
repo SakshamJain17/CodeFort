@@ -66,4 +66,4 @@ pnpm workspace; internal packages are consumed as TS source (`main: src/index.ts
 
 ## Deploy
 
-Vercel builds kit, extension and site from `vercel.json` on push to main. Vercel production (https://blackout-red.vercel.app) is deployed with `scripts/deploy-site.sh`, which then verifies the hosted kit against the ENS record. Secrets (`DEPLOYER_KEY`, `ATTACKER_KEY`, Safe owner keys) live in `contracts/.env` (gitignored).
+Vercel builds kit, extension and site from `vercel.json` on push to main. Vercel production (https://copeybara-app.vercel.app) is deployed with `scripts/deploy-site.sh`, which then verifies the hosted kit against the ENS record. Secrets (`DEPLOYER_KEY`, `ATTACKER_KEY`, Safe owner keys) live in `contracts/.env` (gitignored).

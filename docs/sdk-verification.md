@@ -50,7 +50,7 @@ A contract listed with `functions` but no `abi` passes `manifest --onchain`, but
 | Kit flow (`apps/kit/src/flow.ts` + shipped adapters) in the fork test | yes | positions `['spec:vault']`, result `recovered`, user balance 1050 sUSD | — |
 | Extension follows the name and calls the vault's exit `exit` | **no** → fixed | The extension gave `classifyRequest` the manifest only, so the Guard could not decode a `spec` contract: a redeem paying the user came out `unknown` (risky on the protocol's own site). | df8af73 (+ classify.ts in c0d53c1): the snapshot keeps `org.copeybara.exits` and passes it to the Guard. Tests: guard `classify.test.ts`, extension `core.test.ts`, and the fork test checks the kit's real redeem → `exit` |
 | Extension reads status and blocklist of the new name | yes | records read through 3 RPCs: `blocklist ['samplevault-rewards.localhost']`, `status compromised` | — |
-| Widget renders and links to the kit | yes | text: "…withdraw straight from samplevault.eth's contracts…", "Verify this file against samplevault.eth…"; links: `Download the exit kit → /copeybara-kit.html [download]`, `Copeybara certified — check it live ↗ → https://blackout-red.vercel.app/#/certified/samplevault.eth`; the only requests were the page, its bundle and `copeybara-exit.js` | — |
+| Widget renders and links to the kit | yes | text: "…withdraw straight from samplevault.eth's contracts…", "Verify this file against samplevault.eth…"; links: `Download the exit kit → /copeybara-kit.html [download]`, `Copeybara certified — check it live ↗ → https://copeybara-app.vercel.app/#/certified/samplevault.eth`; the only requests were the page, its bundle and `copeybara-exit.js` | — |
 
 ## 3. examples/demoswap against live Sepolia (read only)
 

@@ -8,9 +8,9 @@ Point your agent at these. They are plain Markdown, served from the Copeybara si
 
 | URL | Contents |
 |---|---|
-| `https://blackout-red.vercel.app/llms.txt` | index of every page, with one-line summaries ([llms.txt format](https://llmstxt.org)) |
-| `https://blackout-red.vercel.app/llms-full.txt` | all pages in one file: give this to an agent that can fetch one URL |
-| `https://blackout-red.vercel.app/docs/<page>.md` | one page, e.g. `docs/cli.md`, `docs/exit-spec.md` |
+| `https://copeybara-app.vercel.app/llms.txt` | index of every page, with one-line summaries ([llms.txt format](https://llmstxt.org)) |
+| `https://copeybara-app.vercel.app/llms-full.txt` | all pages in one file: give this to an agent that can fetch one URL |
+| `https://copeybara-app.vercel.app/docs/<page>.md` | one page, e.g. `docs/cli.md`, `docs/exit-spec.md` |
 
 Every page on the website also has **Copy page** (Markdown) and **Copy agent prompt** buttons.
 
@@ -22,8 +22,8 @@ Paste this into your agent. Fill in the five addresses first, or let the agent a
 You are integrating Copeybara into this repository. Copeybara gives our users a saved, verifiable exit kit
 so they can withdraw straight from our contracts when our website, DNS or RPC is down or hijacked.
 
-Documentation (read it before writing code): https://blackout-red.vercel.app/llms-full.txt
-SDK source: https://github.com/Harman206/HACKETH-MUMBAI (packages/protocol-cli, packages/core, packages/widget)
+Documentation (read it before writing code): https://copeybara-app.vercel.app/llms-full.txt
+SDK source: https://github.com/SakshamJain17/CodeSolstice (packages/protocol-cli, packages/core, packages/widget)
 
 Our details (addresses only; never ask for keys):
 - ENS name:          <yourprotocol.eth>
@@ -74,7 +74,7 @@ renders, and safe-batch.json is ready for review. Report anything you skipped an
 ### Add a declarative exit for one contract
 
 ```text
-Read https://blackout-red.vercel.app/docs/exit-spec.md. In copeybara.config.ts add our contract
+Read https://copeybara-app.vercel.app/docs/exit-spec.md. In copeybara.config.ts add our contract
 <name> at <0x…> on chain <id> under adapter "spec" with exactly one exit function, and an ExitKind under
 `exits` that discovers positions and exits them to $account. Use only address, bool and (u)intN arguments,
 pin every address argument to $account, and use $min:i for minimum outputs. Run
@@ -85,7 +85,7 @@ second call; if the exit needs one, stop and tell me.
 ### Fingerprint our site in CI
 
 ```text
-Read https://blackout-red.vercel.app/docs/site-fingerprint.md. Add the Copeybara plugin for our bundler with
+Read https://copeybara-app.vercel.app/docs/site-fingerprint.md. Add the Copeybara plugin for our bundler with
 ens: '<yourprotocol.eth>'. Make every third-party <script> either self-hosted or pinned with an integrity
 attribute that matches its bytes. Make CI fail when the plugin fails, and keep the job summary it writes.
 Do not publish anything: org.copeybara.site is updated later through `pnpm copeybara propose`.
@@ -94,7 +94,7 @@ Do not publish anything: org.copeybara.site is updated later through `pnpm copey
 ### Prepare a release
 
 ```text
-Read https://blackout-red.vercel.app/docs/runbooks.md (Release). Build the kit with
+Read https://copeybara-app.vercel.app/docs/runbooks.md (Release). Build the kit with
 SOURCE_DATE_EPOCH=0, bump kit.version in copeybara.config.ts, run `pnpm copeybara manifest --onchain`,
 `pnpm copeybara release`, `pnpm copeybara fingerprint --dist <dir>` and `pnpm copeybara propose`.
 Show me every call in the batch and stop. Never sign or send anything.
@@ -103,7 +103,7 @@ Show me every call in the batch and stop. Never sign or send anything.
 ### Respond to an incident
 
 ```text
-Our website may be hijacked. Read https://blackout-red.vercel.app/docs/runbooks.md (Incident). Run
+Our website may be hijacked. Read https://copeybara-app.vercel.app/docs/runbooks.md (Incident). Run
 `pnpm copeybara incident --state compromised --note "<one line for users>"` with --block for every
 look-alike host I give you, and show me the batch. Draft a short message telling users to use their saved
 exit kit and to check it against <yourprotocol.eth>. Never sign or send anything.

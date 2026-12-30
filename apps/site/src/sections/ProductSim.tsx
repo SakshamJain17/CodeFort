@@ -444,7 +444,7 @@ function Fit({ w, h, children }: { w: number; h: number; children: ComponentChil
   );
 }
 
-const KIT_URL = `blackout-red.vercel.app/copeybara-kit.html?ens=${ENS_NAME}`;
+const KIT_URL = `copeybara-app.vercel.app/copeybara-kit.html?ens=${ENS_NAME}`;
 
 function Toolbar({ url }: { url: string }) {
   return (

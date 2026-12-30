@@ -8,7 +8,7 @@
 (() => {
   const TAG = 'copeybara-exit';
   if (typeof customElements === 'undefined' || customElements.get(TAG)) return;
-  const CHECK = 'https://blackout-red.vercel.app/#/certified/';
+  const CHECK = 'https://copeybara-app.vercel.app/#/certified/';
   const HEX = /^[0-9a-f]{64}$/;
   const NAME = /^[a-z0-9-]+(\.[a-z0-9-]+)*\.eth$/;
   const CSS = `

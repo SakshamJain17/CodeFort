@@ -1,6 +1,6 @@
 /** Copy for the developer (SDK) page. Every command and output here is real; see packages/protocol-cli and examples/demoswap. */
 
-export const REPO_URL = 'https://github.com/Harman206/HACKETH-MUMBAI';
+export const REPO_URL = 'https://github.com/SakshamJain17/CodeSolstice';
 
 export const DEV_HERO = {
   title: 'Ship an exit that outlives your website.',

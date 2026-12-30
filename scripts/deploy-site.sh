@@ -3,7 +3,7 @@
 #   scripts/deploy-site.sh            (needs `vercel login`; scope via VERCEL_SCOPE)
 set -euo pipefail
 cd "$(dirname "$0")/.."
-SCOPE=${VERCEL_SCOPE:-harman206s-projects}
+SCOPE=${VERCEL_SCOPE:-sakshamjain17s-projects}
 SOURCE_DATE_EPOCH=0 pnpm --filter @copeybara/kit build >/dev/null
 node apps/extension/scripts/build.mjs >/dev/null
 pnpm --filter @copeybara/site build >/dev/null
@@ -12,5 +12,5 @@ mkdir -p deploy/blackout && cp -R apps/site/dist/. deploy/blackout/
 [ -f deploy/blackout/vercel.json ] || cp scripts/vercel.site.json deploy/blackout/vercel.json
 ( cd deploy/blackout && vercel deploy --prod --yes --scope "$SCOPE" )
 # The hosted kit must still match the ENS release record.
-curl -s https://blackout-red.vercel.app/copeybara-kit.html -o /tmp/copeybara-hosted-kit.html
+curl -s https://copeybara-app.vercel.app/copeybara-kit.html -o /tmp/copeybara-hosted-kit.html
 scripts/verify-kit.sh /tmp/copeybara-hosted-kit.html demoswap-blackout.eth

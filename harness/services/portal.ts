@@ -9,7 +9,7 @@ import { hijackRequest } from './hijack-request';
 import { readCopeybaraRecords } from '@copeybara/ens';
 import { createQuorum } from '@copeybara/quorum';
 
-export const HOSTED_SITE = 'https://blackout-red.vercel.app';
+export const HOSTED_SITE = 'https://copeybara-app.vercel.app';
 /** The scam pages' host (served by the control server; *.localhost is loopback in browsers). */
 export const SCAM_HOST = 'demoswap-airdrop.localhost';
 /** Uniswap's Permit2 (same address on every chain) and the Sepolia Uniswap v3 position manager (the LP NFTs). */
