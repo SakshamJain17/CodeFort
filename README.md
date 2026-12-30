@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://copeybara-app.vercel.app"><b>Live site</b></a> ·
   <a href="https://copeybara-app.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth"><b>Try an exit</b></a> ·
-  <a href="#demo-video"><b>Demo video</b></a> ·
+  <a href="#demo-video-and-presentation"><b>Demo video & presentation</b></a> ·
   <a href="https://copeybara-app.vercel.app/#/docs"><b>Developer docs</b></a> ·
   <a href="#partner-tracks"><b>Partner tracks</b></a>
 </p>
@@ -38,17 +38,17 @@
 - **Why it's different.** Nothing is trusted, everything is checked: the kit's fingerprint against ENS, every chain read against three RPCs, and every transaction against a fail-closed Exit Guard that can only ever pay you.
 - **Proof.** A live rescue on Sepolia with the website, DNS and RPC switched off; the 2022 Curve hijack replayed on a mainnet fork (400,227.23 USDC lost without Copeybara, 0 with it); 696 of 697 real drainer requests stopped or held before signing; 917 automated tests.
 
-## Demo video
+## Demo video and presentation
 
-<!--
-  DEMO VIDEO: paste the link in both places below (YouTube, Loom or the ETHGlobal showcase URL)
-  and delete the "coming soon" line. A thumbnail link works well on GitHub:
-  [![Watch the Copeybara demo](assets/brand/copey-card-fan.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
--->
+Watch Team ByteCoders present Copeybara for CodeSolstice in the full product walkthrough (5:02).
 
-> **Demo:** a CodeSolstice demo video has not been published yet. You can [try a real exit on Sepolia](https://copeybara-app.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth) in under a minute.
+[![Watch the Copeybara product walkthrough](docs/media/video-preview.jpg)](https://github.com/SakshamJain17/CodeSolstice/blob/main/docs/media/ByteCoders-Copeybara.mp4)
 
-The original demonstration scenario follows one user through a controlled attack on Sepolia: DemoSwap's site is hijacked and drains a wallet that has no protection; then the website and its RPC are switched off, and the same user exits every position with a saved kit that checks itself against ENS.
+[**Watch the video**](https://github.com/SakshamJain17/CodeSolstice/blob/main/docs/media/ByteCoders-Copeybara.mp4) · [Download MP4](https://github.com/SakshamJain17/CodeSolstice/raw/refs/heads/main/docs/media/ByteCoders-Copeybara.mp4) · [**View the presentation (PDF)**](docs/media/ByteCoders-Copeybara.pdf)
+
+The MP4 uses H.264 video and AAC audio for browser compatibility. Click the preview to open GitHub's video file page. The presentation includes the problem, architecture, workflow and evaluation results.
+
+[Try the Sepolia exit kit](https://copeybara-app.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth) · [Open the live website](https://copeybara-app.vercel.app)
 
 ## The problem: the contracts were fine, the website was the weapon
 
