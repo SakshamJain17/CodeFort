@@ -42,11 +42,11 @@
 
 Watch Team ByteCoders present Copeybara for CodeSolstice in the full product walkthrough (5:02).
 
-[![Watch the Copeybara product walkthrough](docs/media/video-preview.jpg)](https://github.com/SakshamJain17/CodeSolstice/blob/main/docs/media/ByteCoders-Copeybara.mp4)
+[![Watch the Copeybara product walkthrough](docs/media/video-preview.jpg)](https://drive.google.com/file/d/1JQHpydeMcWSrfkj0fQhQcvkI96Rrv5U3/view?usp=sharing)
 
-[**Watch the video**](https://github.com/SakshamJain17/CodeSolstice/blob/main/docs/media/ByteCoders-Copeybara.mp4) · [Download MP4](https://github.com/SakshamJain17/CodeSolstice/raw/refs/heads/main/docs/media/ByteCoders-Copeybara.mp4) · [**View the presentation (PDF)**](docs/media/ByteCoders-Copeybara.pdf)
+[**Watch the video on Google Drive**](https://drive.google.com/file/d/1JQHpydeMcWSrfkj0fQhQcvkI96Rrv5U3/view?usp=sharing) · [Download MP4](https://github.com/SakshamJain17/CodeSolstice/raw/refs/heads/main/docs/media/ByteCoders-Copeybara.mp4) · [**View the presentation (PDF)**](docs/media/ByteCoders-Copeybara.pdf)
 
-The MP4 uses H.264 video and AAC audio for browser compatibility. Click the preview to open GitHub's video file page. The presentation includes the problem, architecture, workflow and evaluation results.
+The MP4 uses H.264 video and AAC audio for browser compatibility. Click the preview to watch on Google Drive. The presentation includes the problem, architecture, workflow and evaluation results.
 
 [Try the Sepolia exit kit](https://copeybara-app.vercel.app/copeybara-kit.html?ens=demoswap-blackout.eth) · [Open the live website](https://copeybara-app.vercel.app)
 
